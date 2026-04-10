@@ -1,3 +1,8 @@
+---
+layout: default
+title: Support — USB Moaner
+---
+
 # USB Moaner — Support
 
 **USB Moaner: Funny Plug Sounds** is a macOS menu bar app that plays funny sounds when USB devices are plugged in or unplugged.

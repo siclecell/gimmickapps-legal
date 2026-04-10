@@ -1,3 +1,8 @@
+---
+layout: default
+title: Privacy Policy — USB Moaner
+---
+
 # Privacy Policy for USB Moaner: Funny Plug Sounds
 
 **Last Updated:** April 9, 2026
